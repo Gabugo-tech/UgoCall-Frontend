@@ -1,6 +1,6 @@
 'use strict';
 
-const API = 'http://localhost:3000/api';
+const API = 'https://ugocall-backend.onrender.com/api';
 
 // ─── State ───
 let selectedPlan = 'monthly';
