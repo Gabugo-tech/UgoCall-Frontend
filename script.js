@@ -3,10 +3,9 @@
 const API = 'https://ugocall-backend.onrender.com/api';
 
 // ─── State ───
-let selectedPlan = 'monthly';
-let selectedPrice = '12.90';
+let selectedPlan = 'standard';
+let selectedPrice = '2000';
 let selectedEdition = 'standard';
-let billingMonthly = false;
 
 // ─────────────────────────────────────────────
 // NAVBAR
@@ -72,18 +71,25 @@ function animateCounter(el) {
 document.querySelectorAll('.stat[data-s]').forEach(el => observer.observe(el));
 
 // ─────────────────────────────────────────────
-// BILLING TOGGLE
+// BILLING TOGGLE — removed (now monthly only)
 // ─────────────────────────────────────────────
-document.getElementById('bilTog').addEventListener('change', function () {
-  billingMonthly = this.checked;
-  if (billingMonthly) {
-    document.getElementById('proAmt').textContent = '12.90';
-    document.getElementById('proPeriod').textContent = '/ month';
-  } else {
-    document.getElementById('proAmt').textContent = '4.50';
-    document.getElementById('proPeriod').textContent = '/ week';
+
+// Open license modal for a specific plan
+function openLicModal(plan) {
+  selectedPlan = plan || 'standard';
+  selectedPrice = plan === 'pro' ? '10000' : '2000';
+  // highlight correct plan in modal
+  document.querySelectorAll('.plan').forEach(p => {
+    p.classList.remove('plan-on');
+    p.querySelector('.pr').classList.remove('pr-on');
+  });
+  const target = document.querySelector(`.plan[data-plan="${selectedPlan}"]`);
+  if (target) {
+    target.classList.add('plan-on');
+    target.querySelector('.pr').classList.add('pr-on');
   }
-});
+  openModal('licModal');
+}
 
 // ─────────────────────────────────────────────
 // FAQ ACCORDION
@@ -177,9 +183,9 @@ function pickPlan(el, plan, price) {
 }
 
 function goCheckout() {
-  const labels = { weekly: 'Weekly · $4.50', monthly: 'Monthly · $12.90', lifetime: 'Lifetime · $39.99' };
-  document.getElementById('coSum').textContent = `UgoCall Pro — ${labels[selectedPlan]}`;
-  document.getElementById('coTotal').textContent = `$${selectedPrice}`;
+  const labels = { standard: 'Standard · ₦2,000', pro: 'Pro · ₦10,000' };
+  document.getElementById('coSum').textContent = `UgoCall ${labels[selectedPlan]} — Monthly`;
+  document.getElementById('coTotal').textContent = `₦${Number(selectedPrice).toLocaleString()}`;
   closeModal('licModal');
   openModal('coModal');
 }

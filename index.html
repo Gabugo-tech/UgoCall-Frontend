@@ -54,7 +54,7 @@
         <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download Free APK
       </button>
-      <button class="btn btn-outline btn-xl" onclick="openModal('licModal')">Get Pro — from $4.50/wk</button>
+      <button class="btn btn-outline btn-xl" onclick="openModal('licModal')">Get Pro — ₦10,000/month</button>
     </div>
     <div class="hero-apps">
       <span class="works-lbl">Works in</span>
@@ -159,18 +159,13 @@
 <!-- PRICING -->
 <section class="sec pricing-sec" id="pricing">
   <div class="container">
-    <div class="sec-hd" data-s><span class="tag">PRICING</span><h2>Two Versions. One Goal.</h2><p>Start free, upgrade when you need Pro features.</p></div>
-    <div class="billing-row" data-s>
-      <span class="bil" id="bilW">Weekly</span>
-      <label class="tog"><input type="checkbox" id="bilTog"/><span class="tog-t"><span class="tog-th"></span></span></label>
-      <span class="bil" id="bilM">Monthly <span class="save-chip">Save 30%</span></span>
-    </div>
+    <div class="sec-hd" data-s><span class="tag">PRICING</span><h2>Two Versions. One Goal.</h2><p>Both plans are monthly and expire after 30 days.</p></div>
     <div class="price-grid" data-s>
       <div class="pc">
         <div class="pc-tier">STANDARD</div>
         <div class="pc-name">UgoCall</div>
         <div class="pc-ver">Version 1.0</div>
-        <div class="pc-pb"><div class="pc-free">Free</div><div class="pc-fn">No license required</div></div>
+        <div class="pc-pb"><div class="pc-free">₦2,000<span style="font-size:16px;color:#8b92a5">/mo</span></div><div class="pc-fn">Standard monthly · 30 days</div></div>
         <ul class="pc-ul">
           <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom camera source</li>
           <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Image &amp; video input</li>
@@ -180,7 +175,7 @@
           <li class="no"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Deep Face Live</li>
           <li class="no"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>4K · 60fps</li>
         </ul>
-        <button class="btn btn-outline btn-full" onclick="openDlModal('standard')">Download Standard</button>
+        <button class="btn btn-outline btn-full" onclick="openLicModal('standard')">Get Standard License</button>
       </div>
       <div class="pc pc-pro">
         <div class="pc-popular">👑 Most Popular</div>
@@ -188,9 +183,9 @@
         <div class="pc-name">UgoCall Pro</div>
         <div class="pc-ver">Version 1.0</div>
         <div class="pc-pb">
-          <div class="pc-price"><span class="pc-cur">$</span><span id="proAmt">4.50</span></div>
-          <div class="pc-period" id="proPeriod">/ week</div>
-          <div class="pc-fn">Instant key · Sent to email</div>
+          <div class="pc-price"><span class="pc-cur">₦</span><span id="proAmt">10,000</span></div>
+          <div class="pc-period" id="proPeriod">/ month</div>
+          <div class="pc-fn">Pro monthly · 30 days · Instant key</div>
         </div>
         <ul class="pc-ul">
           <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Everything in Standard</li>
@@ -285,11 +280,10 @@
     <button class="mx" onclick="closeModal('licModal')">✕</button>
     <div class="mic" style="font-size:28px">👑</div>
     <h2>Get UgoCall Pro</h2>
-    <p>License key delivered instantly to your email.</p>
+    <p>License key delivered instantly to your email. All plans expire after 30 days.</p>
     <div class="plans">
-      <div class="plan" onclick="pickPlan(this,'weekly','4.50')" data-plan="weekly"><div class="pr"></div><div class="pi"><b>Weekly</b><span>Try it out</span></div><div class="pa">$4.50<small>/wk</small></div></div>
-      <div class="plan plan-on" onclick="pickPlan(this,'monthly','12.90')" data-plan="monthly"><div class="pr pr-on"></div><div class="pi"><b>Monthly</b><span>Save 30% · Most popular</span></div><div class="pa">$12.90<small>/mo</small></div><span class="ptag">BEST</span></div>
-      <div class="plan" onclick="pickPlan(this,'lifetime','39.99')" data-plan="lifetime"><div class="pr"></div><div class="pi"><b>Lifetime</b><span>One-time</span></div><div class="pa">$39.99</div></div>
+      <div class="plan plan-on" onclick="pickPlan(this,'standard','2000')" data-plan="standard"><div class="pr pr-on"></div><div class="pi"><b>Standard</b><span>Basic features · 30 days</span></div><div class="pa">₦2,000<small>/mo</small></div></div>
+      <div class="plan" onclick="pickPlan(this,'pro','10000')" data-plan="pro"><div class="pr"></div><div class="pi"><b>Pro</b><span>All features · 30 days</span></div><div class="pa">₦10,000<small>/mo</small></div><span class="ptag">PRO</span></div>
     </div>
     <div class="pay-row"><span class="pay-lbl">Pay with</span><div class="pay-opts"><span>💳 Card</span><span>🅿️ PayPal</span><span>₿ Crypto</span></div></div>
     <div class="mbtns">
@@ -304,7 +298,7 @@
   <div class="modal modal-lg">
     <button class="mx" onclick="closeModal('coModal')">✕</button>
     <h2>Complete Your Order</h2>
-    <p class="co-sum" id="coSum">UgoCall Pro — Monthly · $12.90</p>
+    <p class="co-sum" id="coSum">UgoCall Standard — Monthly · ₦2,000</p>
     <form class="co-form" onsubmit="placeOrder(event)">
       <div class="frow">
         <div class="fg"><label>First Name</label><input type="text" id="coFirst" placeholder="John" required/></div>
@@ -314,7 +308,7 @@
       <div class="fg"><label>Payment</label>
         <select id="coPay"><option value="card">💳 Credit / Debit Card</option><option value="paypal">🅿️ PayPal</option><option value="crypto">₿ Cryptocurrency</option></select>
       </div>
-      <div class="order-line"><span>Total due today</span><strong id="coTotal">$12.90</strong></div>
+      <div class="order-line"><span>Total due today</span><strong id="coTotal">₦2,000</strong></div>
       <button type="submit" class="btn btn-primary btn-full" id="coBtn"><span id="coBtnTxt">Place Order &amp; Get Key</span></button>
     </form>
   </div>
