@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>UgoCall — Virtual Camera for Android</title>
+<meta name="description" content="Stream any video as your live camera in WhatsApp, Zoom, KakaoTalk, TikTok and more. The professional virtual camera app for Android."/>
+<link rel="stylesheet" href="style.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo"><span class="logo-ic">●</span>UgoCall</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#apps">Compatible Apps</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="btn btn-ghost btn-sm" onclick="openModal('valModal')">Validate Key</button>
+      <button class="btn btn-primary btn-sm" onclick="openDlModal('standard')">Download Free</button>
+    </div>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mob-nav" id="mobNav">
+  <ul>
+    <li><a href="#how" class="mc">How It Works</a></li>
+    <li><a href="#features" class="mc">Features</a></li>
+    <li><a href="#apps" class="mc">Compatible Apps</a></li>
+    <li><a href="#pricing" class="mc">Pricing</a></li>
+    <li><a href="#faq" class="mc">FAQ</a></li>
+  </ul>
+  <div style="display:flex;flex-direction:column;gap:10px;padding-top:16px;border-top:1px solid #1e2433;margin-top:8px">
+    <button class="btn btn-ghost" onclick="openModal('valModal');closeMob()">Validate Key</button>
+    <button class="btn btn-primary" onclick="openDlModal('standard');closeMob()">Download Free</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"><div class="g g1"></div><div class="g g2"></div><div class="g g3"></div><div class="grid-bg"></div></div>
+  <div class="hero-content">
+    <div class="hero-tag"><span class="live-dot"></span>Virtual Camera Engine · Android</div>
+    <h1>Your Video.<br/><span class="hl">Any App's Camera.</span></h1>
+    <p class="hero-p">Upload a video — UgoCall injects it as your live camera feed in WhatsApp, Zoom, KakaoTalk, TikTok, Telegram and every other app. No one knows it's not your real camera.</p>
+    <div class="hero-btns">
+      <button class="btn btn-primary btn-xl" onclick="openDlModal('standard')">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download Free APK
+      </button>
+      <button class="btn btn-outline btn-xl" onclick="openModal('licModal')">Get Pro — from $4.50/wk</button>
+    </div>
+    <div class="hero-apps">
+      <span class="works-lbl">Works in</span>
+      <div class="app-pills">
+        <span>WhatsApp</span><span>Zoom</span><span>KakaoTalk</span><span>TikTok</span><span>Telegram</span><span>Instagram</span><span>+40 more</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-phone">
+    <div class="phone">
+      <div class="phone-screen">
+        <div class="vcall">
+          <div class="remote"><div class="avatar">👤</div></div>
+          <div class="local">
+            <svg width="14" height="14" fill="none" stroke="#818cf8" stroke-width="2" viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            <span>UgoCall</span>
+          </div>
+          <div class="vcall-bar">
+            <div class="cb cb-red"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></div>
+            <div class="cb"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+            <div class="cb"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg></div>
+          </div>
+        </div>
+        <div class="active-badge"><div class="ab-dot"></div>UgoCall Active</div>
+      </div>
+    </div>
+    <div class="float-card fc1"><svg width="14" height="14" fill="none" stroke="#22c55e" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Video injected</div>
+    <div class="float-card fc2"><svg width="14" height="14" fill="none" stroke="#818cf8" stroke-width="2" viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg> WhatsApp sees your video</div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-sec">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat" data-s><span class="sn" data-t="10000">0</span><span class="ss">+</span><span class="sl">Active Users</span></div>
+      <div class="sdiv"></div>
+      <div class="stat" data-s><span class="sn" data-t="60">0</span><span class="ss">fps</span><span class="sl">Smooth Output</span></div>
+      <div class="sdiv"></div>
+      <div class="stat" data-s><span class="sn" data-t="40">0</span><span class="ss">+</span><span class="sl">Compatible Apps</span></div>
+      <div class="sdiv"></div>
+      <div class="stat" data-s><span class="sn" data-t="4">0</span><span class="ss">K</span><span class="sl">Max Resolution</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec" id="how">
+  <div class="container">
+    <div class="sec-hd" data-s><span class="tag">HOW IT WORKS</span><h2>Simple. Invisible. Powerful.</h2><p>UgoCall hooks into Android's camera system at the OS level — any app that opens the camera gets your video instead.</p></div>
+    <div class="how-grid">
+      <div class="how-step" data-s><div class="how-n">01</div><div class="how-ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div><h3>Install UgoCall</h3><p>Download the APK and install it on your Android device. No root required.</p></div>
+      <div class="how-arr">→</div>
+      <div class="how-step" data-s><div class="how-n">02</div><div class="how-ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Choose Your Video</h3><p>Pick any video or image from your gallery. This is what others will see.</p></div>
+      <div class="how-arr">→</div>
+      <div class="how-step" data-s><div class="how-n">03</div><div class="how-ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><h3>Open Any Call App</h3><p>Open WhatsApp, Zoom, KakaoTalk — anything. UgoCall feeds your video automatically.</p></div>
+      <div class="how-arr">→</div>
+      <div class="how-step" data-s><div class="how-n">04</div><div class="how-ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><h3>They See Your Video</h3><p>The other person sees your chosen video — not your real camera. Completely undetectable.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="sec feat-sec" id="features">
+  <div class="container">
+    <div class="sec-hd" data-s><span class="tag">FEATURES</span><h2>Built for Serious Creators</h2><p>Everything you need to control what your camera shows — in any app, any time.</p></div>
+    <div class="feat-grid">
+      <div class="feat" data-s><div class="feat-ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Custom Video Sources</h3><p>Use any video or image from your gallery as a live camera feed in any app.</p></div>
+      <div class="feat" data-s><div class="feat-ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>60fps Real-Time Output</h3><p>Smooth, lag-free video injection at up to 60fps on mid-range Android devices.</p></div>
+      <div class="feat" data-s><div class="feat-ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Privacy by Design</h3><p>Your real surroundings never appear on camera. Full control, always.</p></div>
+      <div class="feat" data-s><div class="feat-ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" stroke-width="3"/></svg></div><h3>Works With All Apps</h3><p>Hooks into the Android camera API — works system-wide with every app.</p></div>
+      <div class="feat" data-s><div class="feat-ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3>Scheduled Activation</h3><p>Schedule UgoCall to activate automatically — perfect for recurring meetings.</p></div>
+      <div class="feat" data-s><div class="feat-ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div><h3>Overlays &amp; Watermarks</h3><p>Add text, logos and visual effects on top of your video feed.</p></div>
+      <div class="feat feat-pro" data-s><span class="pro-chip">PRO</span><div class="feat-ic feat-ic-pro"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg></div><h3>Voice Synthesis</h3><p>Generate realistic synthetic voice alongside your virtual camera feed.</p></div>
+      <div class="feat feat-pro" data-s><span class="pro-chip">PRO</span><div class="feat-ic feat-ic-pro"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/></svg></div><h3>Deep Face Live</h3><p>Real-time AI face swap running fully on-device. No cloud needed.</p></div>
+      <div class="feat feat-pro" data-s><span class="pro-chip">PRO</span><div class="feat-ic feat-ic-pro"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Dual Audio Output</h3><p>Route audio to two separate channels simultaneously for advanced setups.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPATIBLE APPS -->
+<section class="sec" id="apps">
+  <div class="container">
+    <div class="sec-hd" data-s><span class="tag">COMPATIBLE APPS</span><h2>Works Everywhere You Call</h2><p>UgoCall works automatically with every app that uses your camera — no per-app setup needed.</p></div>
+    <div class="apps-grid" data-s>
+      <div class="app-tile"><div class="at-ic" style="background:#25D366">WA</div><span>WhatsApp</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#2D8CFF">Z</div><span>Zoom</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#010101">TT</div><span>TikTok</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#2AABEE">TG</div><span>Telegram</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:linear-gradient(135deg,#833ab4,#e1306c)">IG</div><span>Instagram</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#FEE500;color:#000">KK</div><span>KakaoTalk</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#0078D4">MT</div><span>Teams</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#EA4335">GM</div><span>Google Meet</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#1877F2">FB</div><span>Messenger</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#00B900">LN</div><span>LINE</span></div>
+      <div class="app-tile"><div class="at-ic" style="background:#9b59b6">SK</div><span>Skype</span></div>
+      <div class="app-tile"><div class="at-ic at-more">+30</div><span>More Apps</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="sec pricing-sec" id="pricing">
+  <div class="container">
+    <div class="sec-hd" data-s><span class="tag">PRICING</span><h2>Two Versions. One Goal.</h2><p>Start free, upgrade when you need Pro features.</p></div>
+    <div class="billing-row" data-s>
+      <span class="bil" id="bilW">Weekly</span>
+      <label class="tog"><input type="checkbox" id="bilTog"/><span class="tog-t"><span class="tog-th"></span></span></label>
+      <span class="bil" id="bilM">Monthly <span class="save-chip">Save 30%</span></span>
+    </div>
+    <div class="price-grid" data-s>
+      <div class="pc">
+        <div class="pc-tier">STANDARD</div>
+        <div class="pc-name">UgoCall</div>
+        <div class="pc-ver">Version 1.0</div>
+        <div class="pc-pb"><div class="pc-free">Free</div><div class="pc-fn">No license required</div></div>
+        <ul class="pc-ul">
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom camera source</li>
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Image &amp; video input</li>
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Standard HD · 30fps</li>
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Works with all apps</li>
+          <li class="no"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Voice Synthesis</li>
+          <li class="no"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Deep Face Live</li>
+          <li class="no"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>4K · 60fps</li>
+        </ul>
+        <button class="btn btn-outline btn-full" onclick="openDlModal('standard')">Download Standard</button>
+      </div>
+      <div class="pc pc-pro">
+        <div class="pc-popular">👑 Most Popular</div>
+        <div class="pc-tier">PREMIUM</div>
+        <div class="pc-name">UgoCall Pro</div>
+        <div class="pc-ver">Version 1.0</div>
+        <div class="pc-pb">
+          <div class="pc-price"><span class="pc-cur">$</span><span id="proAmt">4.50</span></div>
+          <div class="pc-period" id="proPeriod">/ week</div>
+          <div class="pc-fn">Instant key · Sent to email</div>
+        </div>
+        <ul class="pc-ul">
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Everything in Standard</li>
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Voice Synthesis</li>
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Deep Face Live</li>
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Scheduled Activation</li>
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Dual Audio Output</li>
+          <li class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>HD · 4K · 60fps</li>
+        </ul>
+        <button class="btn btn-primary btn-full" onclick="openModal('licModal')">Get Pro License</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq-sec" id="faq">
+  <div class="container">
+    <div class="sec-hd" data-s><span class="tag">FAQ</span><h2>Common Questions</h2></div>
+    <div class="faq-list" data-s>
+      <div class="fi"><button class="fq">Does UgoCall require root?<span class="fic">+</span></button><div class="fa"><p>No root required. UgoCall uses Android's standard virtual camera API on Android 10+.</p></div></div>
+      <div class="fi"><button class="fq">Can the other person detect it's a fake camera?<span class="fic">+</span></button><div class="fa"><p>No. UgoCall replaces the camera at OS level. Apps like WhatsApp and Zoom see it as a normal camera stream.</p></div></div>
+      <div class="fi"><button class="fq">Which Android versions are supported?<span class="fic">+</span></button><div class="fa"><p>Android 10 (API 29) and above. Tested on Samsung, Xiaomi, OnePlus, Oppo, Vivo and other major brands.</p></div></div>
+      <div class="fi"><button class="fq">How does license activation work?<span class="fic">+</span></button><div class="fa"><p>After purchase, you receive a key instantly by email. Open UgoCall → Activate Pro → Enter your key. Done.</p></div></div>
+      <div class="fi"><button class="fq">What payment methods are accepted?<span class="fic">+</span></button><div class="fa"><p>Credit/debit cards, PayPal, and cryptocurrency (Bitcoin, USDT). Licenses delivered within seconds.</p></div></div>
+      <div class="fi"><button class="fq">Is there a refund policy?<span class="fic">+</span></button><div class="fa"><p>Yes — 24-hour full refund if the app doesn't work on your device. No questions asked.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="download">
+  <div class="cta-bg"><div class="cg cg1"></div><div class="cg cg2"></div></div>
+  <div class="container">
+    <div class="cta-inner" data-s>
+      <h2>Ready to Take Control?</h2>
+      <p>Join thousands of creators using UgoCall daily for video calls, streams and presentations.</p>
+      <div class="cta-btns">
+        <button class="btn btn-primary btn-xl" onclick="openDlModal('standard')">Download Free APK</button>
+        <button class="btn btn-outline btn-xl" onclick="openModal('licModal')">Get Pro License</button>
+      </div>
+      <p class="cta-note">Free forever · No account needed · Instant APK · 24h refund guarantee</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#" class="logo"><span class="logo-ic">●</span>UgoCall</a>
+        <p>Professional virtual camera software for Android. Replace your camera feed in any video call app — privately and instantly.</p>
+        <div class="socials">
+          <a href="#" aria-label="Telegram"><svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.17 13.912l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.978.647z"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col"><h4>Product</h4><ul><li><a href="#how">How It Works</a></li><li><a href="#features">Features</a></li><li><a href="#apps">Compatible Apps</a></li><li><a href="#" onclick="openDlModal('standard');return false">Download APK</a></li></ul></div>
+      <div class="foot-col"><h4>License</h4><ul><li><a href="#pricing">Pricing</a></li><li><a href="#" onclick="openModal('licModal');return false">Buy Pro</a></li><li><a href="#" onclick="openModal('valModal');return false">Validate Key</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div class="foot-col"><h4>Support</h4><ul><li><a href="#" onclick="openModal('ctModal');return false">Contact Us</a></li><li><a href="#">Setup Guide</a></li><li><a href="#">Refund Policy</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2024 UgoCall. All rights reserved.</span><span>Built for creators worldwide.</span></div>
+  </div>
+</footer>
+
+<!-- ══ MODALS ══ -->
+
+<!-- Download -->
+<div class="overlay" id="dlModal">
+  <div class="modal">
+    <button class="mx" onclick="closeModal('dlModal')">✕</button>
+    <div class="mic"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
+    <h2 id="dlTitle">Download UgoCall</h2>
+    <p id="dlDesc">Free edition — no license required.</p>
+    <div class="isteps">
+      <div class="is"><span class="isn">1</span>Tap Download below</div>
+      <div class="is"><span class="isn">2</span>Settings → Allow Unknown Sources</div>
+      <div class="is"><span class="isn">3</span>Open APK → Install</div>
+      <div class="is"><span class="isn">4</span>Launch UgoCall → Pick your video</div>
+    </div>
+    <div class="mbtns">
+      <button class="btn btn-primary btn-full" id="dlBtn" onclick="startDownload()">Download APK</button>
+      <button class="btn btn-ghost btn-full" onclick="closeModal('dlModal')">Maybe Later</button>
+    </div>
+  </div>
+</div>
+
+<!-- License -->
+<div class="overlay" id="licModal">
+  <div class="modal modal-lg">
+    <button class="mx" onclick="closeModal('licModal')">✕</button>
+    <div class="mic" style="font-size:28px">👑</div>
+    <h2>Get UgoCall Pro</h2>
+    <p>License key delivered instantly to your email.</p>
+    <div class="plans">
+      <div class="plan" onclick="pickPlan(this,'weekly','4.50')" data-plan="weekly"><div class="pr"></div><div class="pi"><b>Weekly</b><span>Try it out</span></div><div class="pa">$4.50<small>/wk</small></div></div>
+      <div class="plan plan-on" onclick="pickPlan(this,'monthly','12.90')" data-plan="monthly"><div class="pr pr-on"></div><div class="pi"><b>Monthly</b><span>Save 30% · Most popular</span></div><div class="pa">$12.90<small>/mo</small></div><span class="ptag">BEST</span></div>
+      <div class="plan" onclick="pickPlan(this,'lifetime','39.99')" data-plan="lifetime"><div class="pr"></div><div class="pi"><b>Lifetime</b><span>One-time</span></div><div class="pa">$39.99</div></div>
+    </div>
+    <div class="pay-row"><span class="pay-lbl">Pay with</span><div class="pay-opts"><span>💳 Card</span><span>🅿️ PayPal</span><span>₿ Crypto</span></div></div>
+    <div class="mbtns">
+      <button class="btn btn-primary btn-full" onclick="goCheckout()">Continue to Payment <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      <p class="mlock">🔒 Secure · Instant delivery · 24h refund</p>
+    </div>
+  </div>
+</div>
+
+<!-- Checkout -->
+<div class="overlay" id="coModal">
+  <div class="modal modal-lg">
+    <button class="mx" onclick="closeModal('coModal')">✕</button>
+    <h2>Complete Your Order</h2>
+    <p class="co-sum" id="coSum">UgoCall Pro — Monthly · $12.90</p>
+    <form class="co-form" onsubmit="placeOrder(event)">
+      <div class="frow">
+        <div class="fg"><label>First Name</label><input type="text" id="coFirst" placeholder="John" required/></div>
+        <div class="fg"><label>Last Name</label><input type="text" id="coLast" placeholder="Doe"/></div>
+      </div>
+      <div class="fg"><label>Email</label><input type="email" id="coEmail" placeholder="john@example.com" required/><small>License key sent here</small></div>
+      <div class="fg"><label>Payment</label>
+        <select id="coPay"><option value="card">💳 Credit / Debit Card</option><option value="paypal">🅿️ PayPal</option><option value="crypto">₿ Cryptocurrency</option></select>
+      </div>
+      <div class="order-line"><span>Total due today</span><strong id="coTotal">$12.90</strong></div>
+      <button type="submit" class="btn btn-primary btn-full" id="coBtn"><span id="coBtnTxt">Place Order &amp; Get Key</span></button>
+    </form>
+  </div>
+</div>
+
+<!-- Success -->
+<div class="overlay" id="successModal">
+  <div class="modal">
+    <div class="mic" style="background:rgba(34,197,94,.1);border-color:rgba(34,197,94,.3);color:#22c55e;font-weight:800;font-size:24px">✓</div>
+    <h2>Order Confirmed!</h2>
+    <p>Your UgoCall Pro key is ready. Also sent to your email.</p>
+    <div class="key-box"><span id="keyVal">UGOC-XXXX-XXXX-XXXX</span><button class="copy-btn" onclick="copyKey()"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button></div>
+    <p class="key-hint">Open UgoCall → Activate Pro → Enter this key</p>
+    <div class="mbtns"><button class="btn btn-primary btn-full" onclick="closeModal('successModal')">Done</button></div>
+  </div>
+</div>
+
+<!-- Validate -->
+<div class="overlay" id="valModal">
+  <div class="modal">
+    <button class="mx" onclick="closeModal('valModal')">✕</button>
+    <div class="mic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+    <h2>Validate License Key</h2>
+    <p>Check if your activation key is valid.</p>
+    <div class="fg"><label>License Key</label><input type="text" id="valKey" placeholder="UGOC-XXXX-XXXX-XXXX" autocomplete="off" style="letter-spacing:2px;text-transform:uppercase"/></div>
+    <div id="valRes"></div>
+    <div class="mbtns">
+      <button class="btn btn-primary btn-full" onclick="checkKey()">Check Key</button>
+      <button class="btn btn-ghost btn-full" onclick="closeModal('valModal')">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- Contact -->
+<div class="overlay" id="ctModal">
+  <div class="modal modal-lg">
+    <button class="mx" onclick="closeModal('ctModal')">✕</button>
+    <div class="mic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+    <h2>Contact Support</h2>
+    <p>Typically respond within a few hours.</p>
+    <form class="co-form" onsubmit="sendContact(event)">
+      <div class="frow">
+        <div class="fg"><label>Name</label><input type="text" id="ctName" required/></div>
+        <div class="fg"><label>Email</label><input type="email" id="ctEmail" required/></div>
+      </div>
+      <div class="fg"><label>Subject</label><select id="ctSub"><option>Technical Issue</option><option>License Problem</option><option>Refund Request</option><option>General Question</option></select></div>
+      <div class="fg"><label>Message</label><textarea id="ctMsg" rows="4" required></textarea></div>
+      <button type="submit" class="btn btn-primary btn-full" id="ctBtn"><span id="ctBtnTxt">Send Message</span></button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
